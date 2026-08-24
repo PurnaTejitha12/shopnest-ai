@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopNest AI Support</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="brand">
+                <div class="logo">🛍️</div>
+
+                <div>
+                    <h1>ShopNest</h1>
+                    <p>AI Customer Support</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Online
+            </div>
+
+        </header>
+
+
+        <!-- Chat Area -->
+        <main class="chat-container">
+
+            <div class="welcome">
+
+                <div class="bot-icon">
+                    🤖
+                </div>
+
+                <h2>How can we help you?</h2>
+
+                <p>
+                    Ask me about your order, delivery, returns,
+                    refunds, products, or complaints.
+                </p>
+
+            </div>
+
+
+            <!-- Messages -->
+            <div id="chatMessages" class="messages"></div>
+
+
+            <!-- Input -->
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type your question..."
+                    autocomplete="off"
+                >
+
+                <button id="sendButton">
+                    Send
+                </button>
+
+            </div>
+
+            <div class="examples">
+
+                <button onclick="useExample('Where is my order?')">
+                    📦 Order status
+                </button>
+
+                <button onclick="useExample('My delivery is late')">
+                    🚚 Delivery
+                </button>
+
+                <button onclick="useExample('I want to return my product')">
+                    ↩️ Return
+                </button>
+
+                <button onclick="useExample('When will I get my refund?')">
+                    💰 Refund
+                </button>
+
+            </div>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <span>
+                Powered by ShopNest AI
+            </span>
+
+            <span>
+                NLP • Machine Learning • FastAPI
+            </span>
+
+        </footer>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>

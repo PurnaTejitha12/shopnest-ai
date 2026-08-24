@@ -1,0 +1,25 @@
+{
+    "order_status": {
+        "response": "You can check your order status using the tracking information provided after your order was shipped."
+    },
+
+    "delivery_delay": {
+        "response": "We are sorry that your delivery is delayed. Please check your latest tracking information for the current delivery status. If the delay continues, please contact customer support."
+    },
+
+    "return_request": {
+        "response": "To initiate a return, please provide your order details and select the return option if the product is eligible for return."
+    },
+
+    "refund_enquiry": {
+        "response": "Refunds are processed according to the applicable refund policy after the required return or cancellation process is completed. Please contact customer support if you need an update on your refund."
+    },
+
+    "product_query": {
+        "response": "Please provide the product name or product details you are interested in. Our product information can help with specifications, availability, and related questions."
+    },
+
+    "complaint": {
+        "response": "We are sorry to hear that you had an issue. Please provide your order details and describe the problem so our customer support team can assist you."
+    }
+}
