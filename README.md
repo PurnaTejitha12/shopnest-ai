@@ -1,3 +1,8 @@
+## 🚀 Live Demo
+
+**Live Website:**  
+https://shopnest-ai.onrender.com/
+
 # ShopNest E-Commerce AI Customer Support
 
 ## Project Overview
